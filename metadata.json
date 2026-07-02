@@ -1,0 +1,6 @@
+{
+  "name": "Lazzat Restorani",
+  "description": "Lazzat - Premium va milliy taomlar restorani. Eng tansiq taomlar, olijanob muhit va unutilmas lahzalar maskani.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
