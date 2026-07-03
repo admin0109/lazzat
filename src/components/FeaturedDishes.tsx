@@ -9,6 +9,10 @@ export default function FeaturedDishes() {
   const [selectedDish, setSelectedDish] = useState<Dish | null>(null);
   const [favorites, setFavorites] = useState<string[]>([]);
 
+  const getCategoryName = (id: string) =>
+    categories.find((category) => category.id === id)?.name ??
+    (id === 'milliy' ? 'Milliy Taomlar' : id);
+
   // Filter dishes
   const filteredDishes = selectedCategory === 'all'
     ? dishes
@@ -121,7 +125,7 @@ export default function FeaturedDishes() {
                   <div>
                     <div className="flex items-center justify-between mb-2">
                       <span className="font-sans text-[10px] uppercase tracking-widest text-[#d4af37] font-medium">
-                        {categories.find(c => c.id === dish.category)?.name}
+                        {getCategoryName(dish.category)}
                       </span>
                       <div className="flex items-center gap-1">
                         <Star className="w-3.5 h-3.5 fill-[#d4af37] text-[#d4af37]" />
@@ -285,7 +289,7 @@ export default function FeaturedDishes() {
                   <div className="flex justify-between items-start mb-4">
                     <div>
                       <span className="font-sans text-[10px] uppercase tracking-widest text-[#d4af37] font-medium block mb-1">
-                        {categories.find(c => c.id === selectedDish.category)?.name}
+                        {getCategoryName(selectedDish.category)}
                       </span>
                       <h3 className="font-serif text-2xl font-bold text-[#121212] leading-snug">
                         {selectedDish.name}

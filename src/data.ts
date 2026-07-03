@@ -2,7 +2,6 @@ import { Dish, Chef, Review, GalleryItem } from './types';
 
 export const categories = [
   { id: 'all', name: 'Barchasi' },
-  { id: 'milliy', name: 'Milliy Taomlar' },
   { id: 'pitsa', name: 'Pitsa' },
   { id: 'burger-lavash', name: 'Burger & Lavash' },
   { id: 'salatlar', name: 'Salatlar' },

@@ -165,7 +165,7 @@ export default function Navbar() {
             <div className="flex flex-col items-center gap-6 px-6">
               <div className="flex items-center gap-2 mb-4">
                 <div className="w-10 h-10 border-2 border-[#D4AF37] rotate-45 flex items-center justify-center">
-                  <span className="-rotate-45 font-serif font-black text-sm text-[#D4AF37]">S</span>
+                  <span className="-rotate-45 font-serif font-black text-sm text-[#D4AF37]">L</span>
                 </div>
                 <span className="font-serif text-3xl font-bold uppercase tracking-widest text-[#121212]">
                   Lazzat

@@ -55,7 +55,7 @@ export default function LoadingScreen({ onComplete }: LoadingScreenProps) {
             className="absolute inset-2 border border-double border-[#d4af37]/50 rounded-full"
           />
           <span className="font-serif text-5xl font-bold text-[#d4af37] tracking-wider text-shadow-gold">
-            S
+            L
           </span>
         </motion.div>
 
